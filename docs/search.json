@@ -2,7 +2,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "demosite",
+    "title": "Mohiuddin Ibn Shafique",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
   },
@@ -12,5 +12,26 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "Favorites.html",
+    "href": "Favorites.html",
+    "title": "Favorites",
+    "section": "",
+    "text": "Inferential statistics\nProbability theory"
+  },
+  {
+    "objectID": "Favorites.html#favorite-books",
+    "href": "Favorites.html#favorite-books",
+    "title": "Favorites",
+    "section": "",
+    "text": "Inferential statistics\nProbability theory"
+  },
+  {
+    "objectID": "Favorites.html#favorite-courses",
+    "href": "Favorites.html#favorite-courses",
+    "title": "Favorites",
+    "section": "Favorite Courses",
+    "text": "Favorite Courses\n\nSTAT 712\nSTAT 810"
   }
 ]

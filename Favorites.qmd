@@ -1,0 +1,17 @@
+---
+title: "Favorites"
+---
+
+## Favorite Books
+
+-   Inferential statistics
+
+-   Probability theory
+
+## Favorite Courses
+
+-   STAT 712
+
+-   STAT 810
+
+-   

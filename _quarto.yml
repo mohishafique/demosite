@@ -3,12 +3,12 @@ project:
   output-dir: docs
 
 website:
-  title: "demosite"
+  title: "Mohiuddin Ibn Shafique"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      
 
 format:
   html:

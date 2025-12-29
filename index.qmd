@@ -1,11 +1,20 @@
 ---
-title: "demosite"
+title: "Mohiuddin Ibn Shafique"
+image: mypic.png
+resources: resume.pdf
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+  links: 
+    - text: Email
+      icon: envelope
+      href: mailto:shafique@email.sc.edu
+    - text: GitHub
+      icon: github
+      href: https://github.com/mohishafique/
+    - text: Resume
+      icon: file-text
+      href: resume.pdf
+  
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
